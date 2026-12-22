@@ -52,8 +52,6 @@ nav a[aria-current]:after{content:'';height:2px;position:absolute;bottom:2px;lef
 .links{column-gap:26px;row-gap:6px;margin-top:28px;flex-wrap:wrap}
 .links a,.refs a,footer a,.sectionhead a{gap:7px;font-size:.98rem;font-weight:600;color:var(--blue)}
 .links a{min-height:46px;color:var(--ink)}
-.links a.primary{background:var(--blue);color:white;border-radius:9px;padding:0 18px}
-.links a.primary:hover{background:#123f9f}
 section{padding:58px 0 0}
 .sectionhead,footer .wrap{justify-content:space-between;gap:12px;flex-wrap:wrap}
 .sectionhead svg,.refs svg{width:15px;height:15px;stroke-width:2.2}
@@ -92,7 +90,7 @@ footer .wrap{padding:24px 0}
 :root{--gutter:4.5vw}
 .bar{gap:19px}.bar a{font-size:.89rem}.bar .brand{font-size:1.05rem}
 .hero{grid-template-columns:minmax(0,1fr) 27%;gap:4%}.hero h1{font-size:clamp(2.25rem,5.4vw,3.4rem)}
-.links{column-gap:15px}.links a{font-size:.9rem}.links a.primary{padding:0 12px}.links svg{width:17px}
+.links{column-gap:15px}.links a{font-size:.9rem}.links svg{width:17px}
 .paper,.job,.tool,dl div{column-gap:4%}.date{font-size:.86rem}
 }
 @media(max-width:760px){
@@ -113,7 +111,6 @@ h1 span{font-size:1.19rem;margin:0}
 .aff{margin:20px 0 14px;line-height:1.55}
 .story{font-size:1rem}
 .links{margin-top:20px;display:grid;grid-template-columns:auto auto auto;justify-content:start;gap:9px clamp(12px,5.4vw,34px)}
-.links a.primary{grid-column:1/-1;justify-self:start;padding:0 16px}
 .links a{gap:5px;font-size:.95rem}
 section{padding-top:38px}
 .sectionhead{gap:0 8px}
