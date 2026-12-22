@@ -4,4 +4,4 @@
 
 Both pages use plain HTML, CSS and JavaScript. They run on GitHub Pages without a build step.
 
-Serve the repository root with `python3 -m http.server 8080` for local review. Update both language pages and their corresponding public PDFs together. DM Sans is distributed under the SIL Open Font License in `assets/dm-sans-LICENSE.txt`.
+Serve the repository root with `python3 -m http.server 8080` for local review. Update both language pages together. Keep CV PDFs local. DM Sans is distributed under the SIL Open Font License in `assets/dm-sans-LICENSE.txt`.
